@@ -69,7 +69,61 @@ Al igual que en el formulario de registro, el proceso de inicio de sesión tambi
 
 ## Tareas
 
+Una vez que hayas iniciado sesión, serás redirigido a la pantalla principal, donde se mostrarán todas las tareas agregadas por el usuario. Esta pantalla principal contiene diferentes elementos:
+<ol>
+  <li>Área rosa:
+    <ul>
+      <li>Un botón para cerrar sesión, que permite al usuario finalizar su sesión actual.</li>
+      <li>El nombre del usuario que ha iniciado sesión, que se muestra para identificar la cuenta activa.</li>
+      <li>Un contador que muestra el número de tareas incompletas, lo que proporciona una visión rápida del progreso.</li>
+    </ul>
+  </li>
+  <li>Área blanca:
+    <ul>
+      <li>Un campo de búsqueda, que permite al usuario buscar tareas específicas por su título o contenido.</li>
+      <li>Una lista de todas las tareas creadas por el usuario, que se presentan en orden cronológico o según la configuración seleccionada.</li>
+    </ul>
+  </li>
+</ol>
+
+En esta área, el usuario puede visualizar todas sus tareas y realizar acciones adicionales, como marcar una tarea como completada, editar el contenido de una tarea existente o eliminar una tarea de la lista.
+
+Esta pantalla principal brinda una visión general de todas las tareas del usuario y facilita la gestión y organización eficiente de las mismas.
+
+<div align="center">
+<img width="450" alt="estructuraTarea" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/04522616-bef6-4f1a-a92f-3b96f9a6d0dc">
+</div>
+<br>
+
 ### Crear tarea
+
+Para crear una nueva tarea, simplemente pulsa el botón <img width="125" alt="botnonCrearTarea" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/8fd3584e-d785-4430-9631-59272ade8e71"> o el símbolo <img width="35" alt="botonMas" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/086ed56d-3f10-4c14-9550-a7a436252be3"> en la pantalla principal. Esto abrirá una nueva pantalla con un formulario donde podrás ingresar los detalles de la tarea.
+
+En el formulario, podrás escribir el título de la tarea, el cual será visible en la pantalla principal, y añadir una descripción si deseas proporcionar más información sobre la tarea. Además, encontrarás un checklist donde podrás marcar si la tarea está completa o incompleta. <img width="135" alt="checklists" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/773805a6-9efd-4b5c-819d-014a30531ab0">
+
+Una vez que hayas completado el formulario, simplemente presiona el botón <img width="80" alt="botonSubmit" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/b7d721cd-a400-4813-9be6-ae5a120a2f14"> o una opción similar para finalizar la creación de la tarea. La tarea se agregará a la lista de tareas existente y estará visible en la pantalla principal.
+
+<div align="center">
+<img width="450" alt="formTarea" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/456a9ad3-d6cd-4100-906d-9fd113208d10">
+</div>
+<br>
+
+Una vez que hayas creado las tareas, la pantalla principal mostrará las tareas de la siguiente manera:
+
+* Las tareas incompletas se mostrarán en la parte superior de la lista. Cada tarea estará representada por un círculo de color gris.
+
+* Las tareas completas se mostrarán en la parte inferior de la lista. Estas tareas tendrán un círculo de color negro y el título de la tarea estará tachado.
+
+Esta disposición te permite visualizar claramente las tareas que aún están pendientes de completar en la parte superior, mientras que las tareas ya completadas se encontrarán en la parte inferior, ayudándote a mantener un seguimiento de tu progreso y organización.
+<br>
+
+<div align="center">
+<img width="450" alt="formTareaCompletada" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/e60d0158-4e1f-4ea6-8329-17429159eba3">
+</div>
+<br>
+
 ### Eliminar tarea
-## Editar tarea
-## Buscador
+
+
+### Editar tarea
+### Buscador

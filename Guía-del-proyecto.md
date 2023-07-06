@@ -97,7 +97,7 @@ Esta pantalla principal brinda una visión general de todas las tareas del usuar
 
 ### Crear tarea
 
-Para crear una nueva tarea, simplemente pulsa el botón <img width="125" alt="botnonCrearTarea" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/8fd3584e-d785-4430-9631-59272ade8e71"> o el símbolo <img width="35" alt="botonMas" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/086ed56d-3f10-4c14-9550-a7a436252be3"> en la pantalla principal. Esto abrirá una nueva pantalla con un formulario donde podrás ingresar los detalles de la tarea.
+Para crear una nueva tarea, simplemente pulsa el botón <img width="125" alt="botnonCrearTarea" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/8fd3584e-d785-4430-9631-59272ade8e71"> o el símbolo <img width="25" alt="botonMas" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/086ed56d-3f10-4c14-9550-a7a436252be3"> en la pantalla principal. Esto abrirá una nueva pantalla con un formulario donde podrás ingresar los detalles de la tarea.
 
 En el formulario, podrás escribir el título de la tarea, el cual será visible en la pantalla principal, y añadir una descripción si deseas proporcionar más información sobre la tarea. Además, encontrarás un checklist donde podrás marcar si la tarea está completa o incompleta. <img width="135" alt="checklists" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/773805a6-9efd-4b5c-819d-014a30531ab0">
 
@@ -123,7 +123,12 @@ Esta disposición te permite visualizar claramente las tareas que aún están pe
 <br>
 
 ### Eliminar tarea
+Para borrar una tarea, simplemente haz clic en la <img width="25" alt="botonX" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/40014551-035b-45d7-8573-324c35f256a4"> que se encuentra a la derecha de cada tarea. Una vez que hagas clic en ella, aparecerá una pantalla de confirmación. Si decides continuar, al presionar el botón <img width="80" alt="botonEliminar" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/254a5eb8-c4a4-404a-9cfb-7b25390e48e4">, la tarea seleccionada se eliminará tanto de la lista como de la base de datos.
 
+<div align="center">
+<img width="450" alt="validacionEliminar" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/0fd80743-260e-40a2-9c8b-88a8d0e56a0e">
+</div>
+<br>
 
 ### Editar tarea
 ### Buscador

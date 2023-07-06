@@ -31,6 +31,26 @@ Si no se produce ningún error, se mostrará la ruta del servidor como <img widt
 <br>
 
 ## Registro usuario
+
+Para acceder a esta pantalla, haz clic en el enlace <img width="80" alt="botonRegistrarse" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/7fc8b4b9-f5c6-4f93-8c2f-1be40410f017">. A continuación, la pantalla cambiará y se mostrará un formulario de registro donde se te pedirá que ingreses un nombre de usuario, una contraseña y repitas la contraseña para confirmarla. También tendrás la opción de acceder al inicio de sesión si ya tienes una cuenta, a través del botón <img width="150" alt="botonEntrarMiCuenta" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/d324d296-e0e9-4f51-958b-a4fd42242a60">. Una vez que hayas completado el formulario, haz clic en <img width="80" alt="botonRegister" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/35a9e114-fea0-40b6-8b0f-1c290c94221e"> para finalizar el proceso de registro del nuevo usuario.
+
+<div align="center">
+<img width="450" alt="registro" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/f62a6b5b-6e22-4409-943e-35f34eca7769">
+</div>
+<br>
+
+Durante el proceso de registro, el sistema cuenta con validaciones para garantizar un registro óptimo. A continuación, se muestran dos ejemplos de validaciones:
+
+<div align="center">
+<img width="450" alt="validacionRegistro1" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/289c29dc-209d-4b1f-ad23-9cf9d8f47c34">
+</div>
+<div align="center">
+<img width="450" alt="validacionRegistro2" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/b48df372-33b5-4485-805a-c8d00ff6f34d">
+</div>
+<br>
+Estas validaciones se implementan para garantizar la integridad y seguridad de los datos de los usuarios durante el proceso de registro.
+<br>
+
 ## Login usuario
 ## Crear tarea
 ## Eliminar tarea

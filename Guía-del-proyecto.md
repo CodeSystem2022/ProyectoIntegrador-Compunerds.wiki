@@ -52,6 +52,23 @@ Estas validaciones se implementan para garantizar la integridad y seguridad de l
 <br>
 
 ## Login usuario
+
+En la pantalla de inicio de sesión, se te solicitará ingresar tu nombre de usuario y contraseña correspondientes a una cuenta ya registrada. Una vez ingresados estos datos, deberás hacer clic en el botón <img width="65" alt="botonLogin" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/42a364b2-517f-46e8-90ec-9f9eaf7667d0"> para acceder a tu cuenta.
+</div>
+<div align="center">
+<img width="450" alt="formLogin" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/fc7ec41a-b1d3-490d-bd7b-d2bd978945d9">
+</div>
+<br>
+
+Al igual que en el formulario de registro, el proceso de inicio de sesión también cuenta con un sistema de validación. Si los datos ingresados no coinciden con los registros almacenados en la base de datos, se mostrará un mensaje de error indicando que los datos son incorrectos.
+
+<div align="center">
+<img width="450" alt="validacionLogin" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/89b9fc70-57d3-412c-b565-fbecc6eb0c31">
+</div>
+<br>
+
+
+
 ## Crear tarea
 ## Eliminar tarea
 ## Editar tarea

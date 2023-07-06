@@ -1,5 +1,5 @@
 
-**Esta guía tiene como objetivo proporcionar instrucciones para utilizar el proyecto To-Do desarrollado por el equipo CompuNerds.**
+**Este manual tiene como objetivo proporcionar instrucciones para utilizar el proyecto To-Do desarrollado por el equipo CompuNerds.**
 
 ## Primeros pasos
 
@@ -32,7 +32,7 @@ Si no se produce ningún error, se mostrará la ruta del servidor como <img widt
 
 ## Registro usuario
 
-Para acceder a esta pantalla, haz clic en el enlace <img width="80" alt="botonRegistrarse" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/7fc8b4b9-f5c6-4f93-8c2f-1be40410f017">. A continuación, la pantalla cambiará y se mostrará un formulario de registro donde se te pedirá que ingreses un nombre de usuario, una contraseña y repitas la contraseña para confirmarla. También tendrás la opción de acceder al inicio de sesión si ya tienes una cuenta, a través del botón <img width="150" alt="botonEntrarMiCuenta" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/d324d296-e0e9-4f51-958b-a4fd42242a60">. Una vez que hayas completado el formulario, haz clic en <img width="80" alt="botonRegister" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/35a9e114-fea0-40b6-8b0f-1c290c94221e"> para finalizar el proceso de registro del nuevo usuario.
+Para acceder a esta pantalla, haz clic en el enlace <img width="80" alt="botonRegistrarse" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/7fc8b4b9-f5c6-4f93-8c2f-1be40410f017">. A continuación, la pantalla cambiará y se mostrará un formulario de registro donde se te pedirá que ingreses un nombre de usuario, una contraseña y repitas la contraseña para confirmarla. También tendrás la opción de acceder al inicio de sesión si ya tienes una cuenta, a través del botón <img width="150" alt="botonEntrarMiCuenta" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/d324d296-e0e9-4f51-958b-a4fd42242a60">. Una vez que hayas completado el formulario, haz clic en <img width="65" alt="botonRegister" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/35a9e114-fea0-40b6-8b0f-1c290c94221e"> para finalizar el proceso de registro del nuevo usuario.
 
 <div align="center">
 <img width="450" alt="registro" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/f62a6b5b-6e22-4409-943e-35f34eca7769">
@@ -53,7 +53,7 @@ Estas validaciones se implementan para garantizar la integridad y seguridad de l
 
 ## Login usuario
 
-En la pantalla de inicio de sesión, se te solicitará ingresar tu nombre de usuario y contraseña correspondientes a una cuenta ya registrada. Una vez ingresados estos datos, deberás hacer clic en el botón <img width="65" alt="botonLogin" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/42a364b2-517f-46e8-90ec-9f9eaf7667d0"> para acceder a tu cuenta.
+En la pantalla de inicio de sesión, se te solicitará ingresar tu nombre de usuario y contraseña correspondientes a una cuenta ya registrada. Una vez ingresados estos datos, deberás hacer clic en el botón <img width="50" alt="botonLogin" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/42a364b2-517f-46e8-90ec-9f9eaf7667d0"> para acceder a tu cuenta.
 </div>
 <div align="center">
 <img width="450" alt="formLogin" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/fc7ec41a-b1d3-490d-bd7b-d2bd978945d9">
@@ -101,7 +101,7 @@ Para crear una nueva tarea, simplemente pulsa el botón <img width="125" alt="bo
 
 En el formulario, podrás escribir el título de la tarea, el cual será visible en la pantalla principal, y añadir una descripción si deseas proporcionar más información sobre la tarea. Además, encontrarás un checklist donde podrás marcar si la tarea está completa o incompleta. <img width="135" alt="checklists" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/773805a6-9efd-4b5c-819d-014a30531ab0">
 
-Una vez que hayas completado el formulario, simplemente presiona el botón <img width="80" alt="botonSubmit" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/b7d721cd-a400-4813-9be6-ae5a120a2f14"> o una opción similar para finalizar la creación de la tarea. La tarea se agregará a la lista de tareas existente y estará visible en la pantalla principal.
+Una vez que hayas completado el formulario, simplemente presiona el botón <img width="65" alt="botonSubmit" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/b7d721cd-a400-4813-9be6-ae5a120a2f14"> o una opción similar para finalizar la creación de la tarea. La tarea se agregará a la lista de tareas existente y estará visible en la pantalla principal.
 
 <div align="center">
 <img width="450" alt="formTarea" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/456a9ad3-d6cd-4100-906d-9fd113208d10">
@@ -123,7 +123,7 @@ Esta disposición te permite visualizar claramente las tareas que aún están pe
 <br>
 
 ### Eliminar tarea
-Para borrar una tarea, simplemente haz clic en la <img width="25" alt="botonX" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/40014551-035b-45d7-8573-324c35f256a4"> que se encuentra a la derecha de cada tarea. Una vez que hagas clic en ella, aparecerá una pantalla de confirmación. Si decides continuar, al presionar el botón <img width="80" alt="botonEliminar" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/254a5eb8-c4a4-404a-9cfb-7b25390e48e4">, la tarea seleccionada se eliminará tanto de la lista como de la base de datos.
+Para borrar una tarea, basta con hacer clic en la <img width="25" alt="botonX" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/40014551-035b-45d7-8573-324c35f256a4"> que se encuentra a la derecha de cada tarea. Una vez que hagas clic en ella, aparecerá una pantalla de confirmación. Si decides continuar, al presionar el botón <img width="65" alt="botonEliminar" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/254a5eb8-c4a4-404a-9cfb-7b25390e48e4">, la tarea seleccionada se eliminará tanto de la lista como de la base de datos.
 
 <div align="center">
 <img width="450" alt="validacionEliminar" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/0fd80743-260e-40a2-9c8b-88a8d0e56a0e">
@@ -131,4 +131,24 @@ Para borrar una tarea, simplemente haz clic en la <img width="25" alt="botonX" s
 <br>
 
 ### Editar tarea
+
+Para editar una tarea, solo haz clic en el título de la tarea que deseas editar. Esto te llevará a la misma pantalla de la tarea, donde podrás modificar tanto el título como la descripción. También tendrás la opción de marcar la tarea como completa. Una vez que hayas realizado los cambios deseados, simplemente presiona el botón <img width="65" alt="botonSubmit" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/b7d721cd-a400-4813-9be6-ae5a120a2f14"> para guardarlos. Los cambios se actualizarán automáticamente en la lista de tareas.
+
+<div align="center">
+<img width="450" alt="formEditarTarea" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/32d58002-dff9-474f-ac95-ad5b50dca7dd">
+</div>
+<br>
+
 ### Buscador
+
+El buscador opera ingresando la primera palabra del título de una tarea. A medida que se agregan más palabras, el buscador se vuelve más preciso para encontrar la tarea específica. Presiona el botón <img width="65" alt="botonSearch" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/f74638df-d2cb-4c56-93fa-6200a472fae1"> para iniciar la búsqueda.
+
+<div align="center">
+<img width="450" alt="filtrado" src="https://github.com/CodeSystem2022/ProyectoIntegrador-Compunerds/assets/96992783/9fa7f0b6-21ca-404a-808a-755e87ed7982">
+</div>
+<br>
+<br>
+
+Gracias por utilizar esta guía de usuario. Esperamos que te haya sido útil y que te haya brindado una visión clara y completa de las funcionalidades del proyecto. Si tienes alguna pregunta adicional o necesitas ayuda adicional, no dudes en contactarnos. ¡Te deseamos mucho éxito en tu experiencia con el proyecto To-Do!
+
+<br>

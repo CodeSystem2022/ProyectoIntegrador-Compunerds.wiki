@@ -67,9 +67,9 @@ Al igual que en el formulario de registro, el proceso de inicio de sesión tambi
 </div>
 <br>
 
+## Tareas
 
-
-## Crear tarea
-## Eliminar tarea
+### Crear tarea
+### Eliminar tarea
 ## Editar tarea
 ## Buscador
